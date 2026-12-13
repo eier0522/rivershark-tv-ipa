@@ -1,0 +1,16 @@
+name: RiverSharkTV
+options:
+  bundleIdPrefix: com.rivershark
+targets:
+  RiverSharkTV:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources: [App]
+    info:
+      path: App/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rivershark.tv
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
